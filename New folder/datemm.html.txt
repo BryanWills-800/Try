@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date on Button</title>
+</head>
+<body>
+
+    <!-- The button element with a specific ID -->
+    <button id="dateButton">Loading Date...</button>
+
+    <script>
+        // Use the JavaScript Date object to fetch the current system date
+        const today = new Date();
+        
+        // Format the date string according to the user's local settings
+        const formattedDate = today.toLocaleDateString();
+        
+        // Inject the formatted date directly into the button text
+        document.getElementById("dateButton").innerText = formattedDate;
+    </script>
+
+</body>
+</html>
